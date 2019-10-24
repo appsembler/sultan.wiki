@@ -1,5 +1,6 @@
 Before jumping into Let's Start section, we strongly feel you understand the workflow this toolkit is implementing and how to work with that flow to gain the most out of it.
-1. You will start from within your machine. First, we need to clone the repo and create our own copy of the `.env` file using `make environment.create`.
+1. You will start by creating a GCP project or making sure you have access to one.
+1. Then, we need to clone the repo and create our own copy of the `.env` file using `make environment.create`.
 1. Make sure to override the key flags in your newly created `.env.<username>` file.  Here are the most important values to override:
     - `SSH_KEY`: The path to your SSH key that has access to GCP and Github. Access to Github is only required if you're cloning a private repository or pushing to a protected project.
     - `PROJECT_ID`: The ID of the GCP project that is going to host your devstack.
