@@ -1,4 +1,3 @@
-# Sultan
 
 ### An Open edX Remote Devstack by [Appsembler](https://www.appsembler.com)
 
