@@ -1,11 +1,5 @@
 Before jumping into Let's Start section, we strongly feel you understand the workflow this toolkit is implementing and how to work with that flow to gain the most out of it.
-1. You will start from within your machine. First, we need to clone the repo and create  a copy of the `.env` file using `make environment.create`.
-    ```shell
-    $ git clone git@github.com:appsembler/sultan.git
-    $ cd sultan
-    $ make environment.create
-    ```
-1. You will start from within your machine. Please make sure you have access to [appsembler-devstack-30](https://console.cloud.google.com/compute/instances?project=appsembler-devstack-30&authuser=1&folder&organizationId&supportedpurview=project&instancessize=50) project in GCP.
+1. You will start from within your machine. First, we need to clone the repo and create our own copy of the `.env` file using `make environment.create`.
 1. Make sure to override the key flags in your newly created `.env.<username>` file.  Here are the most important values to override:
     - `SSH_KEY`: The path to your SSH key that has access to GCP and Github. Access to Github is only required if you're cloning a private repository or pushing to a protected project.
     - `PROJECT_ID`: The ID of the GCP project that is going to host your devstack.
