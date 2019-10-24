@@ -1,10 +1,10 @@
 ### Requirements
-1. A UNIX machine (Ubuntu or OsX).
-1. Python.
+1. A UNIX-based machine (Ubuntu or OsX).
+1. Python 3 bin in your `$PATH`.
 1. [Authenticated GCloud](https://cloud.google.com/sdk/gcloud/reference/auth/login).
 1. [SSHFS](https://osxfuse.github.io).
 1. [FUSE](https://osxfuse.github.io) for macOS.
-1. A reliable internet connection.
+1. A reliable internet connection (For seamless communication).
 
 ### Setting up the environment
 #### Local configurations
