@@ -1,5 +1,3 @@
-
-## Components
 Those components are the pillars of our solution. Each one tackles a different problem in the way of running a solution.
 
 ### Machine
