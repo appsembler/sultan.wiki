@@ -66,14 +66,14 @@ After provisioning your instance you can create an image from your server immedi
 
 - To create a master image:
     ```bash
-    $ make instance.image.master.create
+    $ make image.master.create
     ```
 
     > Master images are meant to be shipped from a clean, stable instance provisioned from the [devstack](https://www.github.com/appsembler/devstack) master branch. Please don't issue ones from a dirty instance. 
 
 - To create a specific image for yourself:
     ```bash
-    $ make instance.image.create
+    $ make image.create
     ```
 
 ### Create an instance from an image
