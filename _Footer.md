@@ -1,3 +1,12 @@
+
+Sultan `v1.1.0`
+
+An Open edX Remote Devstack Toolkit by Appsembler
+
+***
+
+
+
 Errors are possible all the time. If an error's fired while executing commands from this toolkit it is recommended to do a little bit more debugging.
 While this might be an issue with the tool, we just want you to make sure that have everything correct set up in place:
 * Run make environment.debug and check if all of your environment variables hold the correct values.
