@@ -2,14 +2,19 @@
 1. A UNIX-based machine (Ubuntu or OsX).
 1. Python 3 bin in your `$PATH`.
 1. [Authenticated GCloud](https://cloud.google.com/sdk/gcloud/reference/auth/login).
-1. [SSHFS](https://osxfuse.github.io).
-1. [FUSE](https://osxfuse.github.io) for macOS.
-1. A reliable internet connection (For seamless communication).
+1. [SSHFS](https://osxfuse.github.io).              _(Optional)_
+1. [FUSE](https://osxfuse.github.io) for macOS.     _(Optional)_
+1. A reliable internet connection (For better communication).
 
 ### Setting up the environment
+### Before you start
+- Please refer to the [Components](https://github.com/appsembler/sultan/wiki/components) fore more info on how to install and configure GCloud.
+- You need `virtualenv` library on your machine for our Makefile to execute commands. You can install it using `sudo pip install virtualenv`
+- After installing GCloud, you need to source `~/.bash_profile` or `~/.zshrc` which ever one is used to make gcloud binary active in the `$PATH`
+
 #### Local configurations
 
-- To edit the default values in `.env` file, you can create a personal copy of the `.env` file using
+- To edit the default values in `.configs` file, you can create a personal copy of the `.configs` file using
     ```bash
     $ make environment.create
     ```
