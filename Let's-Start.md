@@ -7,7 +7,7 @@
 1. A reliable internet connection (For better communication).
 
 ### Setting up the environment
-### Before you start
+#### Before you start
 - Please refer to the [Components](https://github.com/appsembler/sultan/wiki/components) fore more info on how to install and configure GCloud.
 - You need `virtualenv` library on your machine for our Makefile to execute commands. You can install it using `sudo pip install virtualenv`
 - After installing GCloud, you need to source `~/.bash_profile` or `~/.zshrc` which ever one is used to make gcloud binary active in the `$PATH`
@@ -18,6 +18,8 @@
     ```bash
     $ make environment.create
     ```
+
+> NOTE: Make sure to un-comment the variables you override in `.configs.<username>` file. Run `make environment.debug` to make sure your overrides took effect.
 
 - In the created file, there are plenty of environment variables that you can override. For example, if you have a specific `SSH_KEY` linked to your Github and your GCP space you can customize it using
     ```bash
