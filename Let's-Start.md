@@ -16,10 +16,10 @@
 
 - To edit the default values in `.configs` file, you can create a personal copy of the `.configs` file using
     ```bash
-    $ make environment.create
+    $ make config.init
     ```
 
-> NOTE: Make sure to un-comment the variables you override in `.configs.<username>` file. Run `make environment.debug` to make sure your overrides took effect.
+> NOTE: Make sure to un-comment the variables you override in `.configs.<username>` file. Run `make config.debug` to make sure your overrides took effect.
 
 - In the created file, there are plenty of environment variables that you can override. For example, if you have a specific `SSH_KEY` linked to your Github and your GCP space you can customize it using
     ```bash
@@ -29,7 +29,7 @@
 
 - You can check the final values of those environment variables to be used in Makefile by running
     ```bash
-    $ make environment.display
+    $ make config.debug
     ```
 
 #### Remote machine setup
