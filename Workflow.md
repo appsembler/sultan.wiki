@@ -4,7 +4,7 @@ Before jumping into Let's Start section, we strongly feel you understand the wor
     * To grant access to a teammate using the the project, please follow [those instructions](https://cloud.google.com/iam/docs/granting-changing-revoking-access) from Google.
 1. After getting access to a GCP project, you'll need to install GCloud SDK. Follow those [instructions](https://cloud.google.com/sdk/install) for step-by-step documentation on how to do so.
 1. Then make sure to obtain a copy of a Service Account Email, and a Service Account Key on your local machine for the GCloud project you just joined or created. Here's how to [Create and Manage Service Accounts](https://cloud.google.com/iam/docs/creating-managing-service-account-keys) from Google.
-1. Now, you can start cloning the repo and creating your own copy of the `.configs` file using `make environment.create`.
+1. Now, you can start cloning the repo and creating your own copy of the `.configs` file using `make config.init`.
 1. Make sure you override the following key variables in your newly created `.configs.<username>` file:
     - `SSH_KEY`: The path to your SSH key that has access to GCP and Github. Access to Github is only required if you're cloning a private repository or pushing to a protected project.
     - `PROJECT_ID`: The ID of the GCP project that is going to host your devstack.
