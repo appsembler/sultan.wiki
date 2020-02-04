@@ -9,7 +9,15 @@ Your local machine is the controller, the Puppet Master of the machines. In orde
 * `~/.ssh/known_hosts`: Carries the known keys for remote hosts. We change your server record every time it's changed so you don't have to interact with this file manually during removing and creating new instances.
 
 ### Machine
-Each developer can maintain only one machine at a time. That machine is based on _Ubuntu 18.04 LTS_ by default. The machine can be changed later from the configuration files. The default provisioned instance comes with _7.5 GB_ of RAM and _200 GB_ disk space to ensure smooth read/write operations over the network.
+Each developer can maintain only one machine at a time. That machine is based on _Ubuntu 18.04 LTS_ by default. You can reconfigure your machine later from the configuration files. 
+
+#### Recommended Machine Type
+You can decide your specs as you please. However, edX [recommends](https://github.com/edx/devstack#getting-started) 2 vCPUs and 8GB of memory.
+
+The default provisioned instance comes with _7.5 GB_ of RAM and _200 GB_ disk space to ensure smooth read/write operations over the network.
+
+#### Preemptible Instances
+The default behavior now is to provision a GCP [preemptible machine](https://cloud.google.com/preemptible-vms/). This will cause a termination of your instance in 24 hours, but will help us reducing the cost by a huge percentage. To turn this off, please refer to your configuration file and remove `--preemptible` flag from `INSTANCE_EXTRA_ARGS` variable.
 
 > Please note that each user can maintain a single machine only; creating a new machine will result in deleting the previous one.
 
